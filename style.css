@@ -1,0 +1,350 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    /* font-family: Arial, sans-serif; */
+}
+header{
+    background-image: url('images/desktop/image-header.jpg');
+    background-size: cover;
+    height: 120vh;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    color: white;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.man{
+    padding: 10px 12px;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    border-radius: 20px;
+}
+.man:hover{
+    background-color: hsl(198, 62%, 26%);
+    pointer-events: none;
+}
+header h1{
+    text-align: center;
+    font-size: 50px;
+    font-weight: 500px;
+    margin-top: 20px;
+    color: white;
+    margin-bottom: 20px;
+}
+header div{
+    text-align: center;
+    margin: 30vh;
+}
+header img{
+    margin-top: 10px;
+}
+.first{
+    display: flex;
+}
+.first img{
+    width: 50%;
+}
+.boy{
+    align-items: center;
+    margin: auto;
+    width: 50%;
+    padding: 50px;
+    background-color: hsl(0, 100%, 100%);
+}
+.first h2{
+    font-size: 50px;
+    width: 50%;
+}
+.first p{
+    font-size: 20px;
+    opacity: 0.6;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.first h4{
+    font-size: 20px;
+    text-decoration: underline hsl(51, 100%, 49%);
+    cursor: pointer;
+}
+.first h4 :hover{
+    cursor: pointer;
+}
+.mail{
+    display: flex;
+}
+.mail img{
+    width: 50%;
+}
+.cup{
+    align-items: center;
+    background-color: hsl(0, 100%, 100%);
+    margin: auto;
+    padding: 50px;
+    width: 50%;
+}
+.cup h2{
+    font-size: 50px;
+    width: 40%;
+}
+.cup p{
+    font-size: 20px;
+    opacity: 0.6;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.cup h4{
+    font-size: 20px;
+    text-decoration: underline hsl(7, 99%, 70%);
+    cursor: pointer;
+}
+ .band{
+    display: flex;
+ }
+ .band .base{
+    background-image: url(images/desktop/image-graphic-design.jpg);
+    background-size: cover;
+    height: 600px;
+    width: 50%;
+    padding: 200px;
+    text-align: center;
+ }
+ .band .band1{
+    background-image: url(images/desktop/image-photography.jpg);
+    background-size: cover;
+    height: 600px;
+    width: 50%;
+    padding: 200px;
+    text-align: center;
+ }
+ .band h3{
+    font-size: 30px;
+    margin-top: 50%;
+ }
+ .base{
+    color: hsl(167, 40%, 24%);
+ }
+ .band1{
+    color: hsl(198, 62%, 26%);
+ }
+ .baba{
+    text-align: center;
+ }
+ .baba h3{
+    font-size: 30px;
+    margin-top: 10%;
+    margin-bottom: 10%;
+    opacity: 0.6;
+ }
+ .baba div{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    text-align: center;
+ }
+ .baba img{
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    display: block;
+    margin: 0 auto 20px;
+ }
+ .baba p{
+    font-size: 20px;
+    line-height: 1.6;
+ }
+ .mum{
+    font-size: 10px;
+    line-height: 0.6;
+    opacity: 0.6;
+ }
+ .baba h4{
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 1000;
+ }
+ .baba01{
+    flex-direction: column;
+ }
+ .baba02{
+    flex-direction: column;
+ }
+ .baba03{
+    flex-direction: column;
+ }
+ .milk{
+    display: flex;
+ }
+ .milk img{
+    font-size: 20px;
+    width: 25%;
+    margin-top: 10%;
+ }
+ footer{
+    text-align: center;
+    background-color: hsl(167, 28%, 45%);
+    padding: 60px 20px;
+ }
+ .logo{
+    width: 150px;
+    margin-bottom: 20px;
+ }
+ footer ul{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    margin-bottom: 30px;
+ }
+ footer ul li{
+    cursor: pointer;
+    color: hsl(167, 36%, 21%);
+ }
+ footer ul li:hover{
+    color: white;
+
+ }
+ footer div{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    cursor: pointer;
+ }
+ footer div :hover{
+    filter: brightness(0) invert(1);
+
+
+    @media screen (max-width: 380px) {
+    header {
+        padding: 20px;
+        background-image: url(images/mobile/image-header.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        min-height: 85vh;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .menu {
+        display: block;
+        width: 25px;
+    }
+
+    header > div {
+        margin: 80px auto 0;
+        text-align: center;
+    }
+
+    header > div h1 {
+        font-size: 32px;
+        letter-spacing: 5px;
+    }
+
+    .first {
+        flex-direction: column-reverse;
+    }
+
+    .first img {
+        width: 100%;
+        height: 320px;
+    }
+
+    .boy {
+        width: 100%;
+        padding: 50px 24px;
+        text-align: center;
+    }
+
+    .first h2 {
+        font-size: 32px;
+        max-width: 100%;
+    }
+
+    .first p {
+        font-size: 16px;
+    }
+
+    /* Stand out */
+    .mail {
+        flex-direction: column;
+    }
+
+    .mail img {
+        width: 100%;
+        height: 320px;
+    }
+
+    .cup {
+        width: 100%;
+        padding: 50px 24px;
+        text-align: center;
+    }
+
+    .cup h2 {
+        font-size: 32px;
+        max-width: 100%;
+    }
+
+    .cup p {
+        font-size: 16px;
+    }
+
+    
+    .band {
+        flex-direction: column;
+    }
+
+    .band .base,
+    .band .band1 {
+        width: 100%;
+        height: 550px;
+        padding: 40px 20px;
+    }
+    
+    .baba {
+        padding: 60px 20px;
+    }
+
+    .baba > div {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .milk {
+        flex-wrap: wrap;
+    }
+
+    .milk img {
+        width: 50%;
+        height: 200px;
+    }
+
+    footer {
+        padding: 50px 20px;
+    }
+
+    footer ul {
+        gap: 25px;
+        margin-bottom: 40px;
+    }
+
+    footer div {
+        gap: 20px;
+    }
+}
+ }
